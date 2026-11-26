@@ -6,6 +6,10 @@ A shared food-fund tracker for groups. Log what was spent on shopping and who ad
 - **iPhone and browsers:** the same screens as a home-screen web app on Firebase Hosting (https://na-ducan.web.app).
 - **Sharing:** Firebase (anonymous sign-in + Firestore). Each group has an invite code; anyone with the code can join.
 
+## Try it
+- **iPhone or any browser:** open https://na-ducan.web.app. On iPhone, tap Share > Add to Home Screen.
+- **Android:** download the APK from the [latest release](https://github.com/useinoski/na_ducan/releases/latest) and install it (allow installs from unknown sources when asked).
+
 ## Layout
 - `www/index.html`: the screens (groups, balance, entry form, calendar, weeks, summaries)
 - `www/firebase-config.js`: Firebase web config. With placeholders, the app keeps data only on the phone.
