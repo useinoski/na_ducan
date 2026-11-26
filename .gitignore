@@ -1,0 +1,11 @@
+node_modules/
+.firebase/
+*.log
+*.apk
+*.aab
+*.zip
+local.properties
+.DS_Store
+.idea/
+# Private group money data, never commit
+notebook-history.json

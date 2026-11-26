@@ -1,0 +1,6 @@
+{
+  "appId": "app.naducan.fund",
+  "appName": "Na dućan",
+  "webDir": "www",
+  "android": { "backgroundColor": "#F3F5F2" }
+}
